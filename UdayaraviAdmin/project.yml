@@ -1,0 +1,19 @@
+name: UdayaraviAdmin
+options:
+  bundleIdPrefix: com.udayaravicreations
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  UdayaraviAdmin:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - project.yml
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.udayaravicreations.admin
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Udayaravi Admin
+        SWIFT_VERSION: "5.0"

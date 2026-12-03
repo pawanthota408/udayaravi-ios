@@ -14,8 +14,12 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
       - name: Build and Package .IPA
         run: |
+          cd UdayaraviAdmin && xcodegen generate && cd ..
           chmod +x build_ipa.sh
           ./build_ipa.sh
 
